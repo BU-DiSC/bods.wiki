@@ -1,4 +1,3 @@
-### To run Data generator
 1. Create the `workloads` directory using 
    ```shell
    mkdir workloads/
