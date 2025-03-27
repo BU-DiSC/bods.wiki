@@ -12,3 +12,5 @@ To effectively measure and generate datasets with varying degrees of sortedness,
 - **L** denotes the maximum displacement of an out-of-order element from its ideal sorted position.
 
 By adjusting K and L, users can create datasets ranging from fully sorted to completely unsorted, allowing for comprehensive benchmarking across different sortedness levels.
+
+Other than the (K, L) metric, other metrics have been proposed that use inversions, which measure the number of pairs in incorrect order, runs, which measure the number of contiguous increasing subsequences in the collection, and exchanges, which measures the least number of swaps to bring the data back in order. Each of these has flaws that make them unsuitable for use in a sortedness benchmark for indexing. 
