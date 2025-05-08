@@ -5,6 +5,7 @@ BoDS is a benchmarking tool designed to evaluate the performance of database sys
 ## Table of Contents
 
 - [Background Information](https://github.com/BU-DiSC/bods/wiki/Background-Information)
+- [Examples](https://github.com/BU-DiSC/bods/wiki/Examples)
 - [Features](https://github.com/BU-DiSC/bods/wiki/Features)
 - [How It Works](https://github.com/BU-DiSC/bods/wiki/How-It-Works)
 - [How to Run](https://github.com/BU-DiSC/bods/wiki/How-to-Run)
